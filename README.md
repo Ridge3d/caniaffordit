@@ -1,4 +1,4 @@
-# Can I Afford It? (v0.1.3)
+# Can I Afford It? (v0.1.4)
 
 A US-dollar, local-first purchase planning prototype. Static HTML/CSS/JavaScript; no dependencies, backend, account, analytics, or saved financial data. Includes a PWA manifest, offline shell, responsive layout and theme toggle. Rates are sample assumptions, not current rates.
 
@@ -32,3 +32,7 @@ Extract the ZIP, then open `index.html` in a browser. For local PWA testing, run
 ## Printable report and installation
 
 Use Print Report above the calculated results. A local, red-and-black branded report contains the current inputs, results, savings plan, methodology and disclaimer; the browser print dialog offers paper or PDF output where supported. Invalid inputs cannot produce a valid report. The install button and install tip are hidden in installed display modes. Browser/device print support varies; verify on physical phones.
+
+## App appearance
+
+The screen uses Sarcastic Swede red, black and neutral shades in both light and dark mode. Report layout and financial calculation logic are unchanged. Verdict text distinguishes affordability, cash-goal warnings and over-budget outcomes.
