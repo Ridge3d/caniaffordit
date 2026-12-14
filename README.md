@@ -1,4 +1,4 @@
-# Can I Afford It? (v0.1)
+# Can I Afford It? (v0.1.2)
 
 A US-dollar, local-first purchase planning prototype. Static HTML/CSS/JavaScript; no dependencies, backend, account, analytics, or saved financial data. Includes a PWA manifest, offline shell, responsive layout and theme toggle. Rates are sample assumptions, not current rates.
 
@@ -15,6 +15,8 @@ Extract the ZIP, then open `index.html` in a browser. For local PWA testing, run
 5. Users can also download the repository ZIP using Code > Download ZIP and open index.html locally. This does not install the PWA directly.
 
 ## Modeling choices
+
+- Take-home pay defaults to an illustrative 75% of gross annual income divided by 12; editing take-home pay switches to manual mode. This is not a tax estimate. Optional costs and savings fields accept zero; blank optional fields are treated as zero. Loan duration must be positive.
 
 - Home: 28% gross monthly housing and 36% total debt ceilings, 20% target down payment, 3% illustrative closing fees. Lower down payments may qualify; actual requirements depend on loan program and lender. Include taxes, insurance, PMI, HOA and maintenance as monthly costs. See [FDIC](https://www.fdic.gov/system/files/2024-08/borrowing-money-how-much-mortgage-can-i-afford.pdf), [CFPB down payment](https://www.consumerfinance.gov/owning-a-home/prepare/determine-your-down-payment/).
 - Car: conservative 20/4/10 guideline, using gross monthly income for all vehicle expenses. [Chase](https://www.chase.com/personal/auto/education/buying/what-is-the-20-4-10-rule-for-car-buying), [Acorns](https://www.acorns.com/learn/borrowing/how-much-car-can-i-afford/).

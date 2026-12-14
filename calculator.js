@@ -11,6 +11,7 @@ const presets={
 };
 function payment(p,r,n){ if(p===0)return 0;const m=r/1200;return m===0?p/n:p*m/(-Math.expm1(-n*Math.log1p(m))); }
 function principal(p,r,n){const m=r/1200;return m===0?p*n:p*(-Math.expm1(-n*Math.log1p(m)))/m;}
+function estimateNet(income){return Math.round(income*0.75/12*100)/100;}
 function calculate(v){
  const gross=v.income/12, net=v.net, free=Math.max(0,net-v.expenses-v.debts-v.reserve);
  const savings=Math.min(v.save,free), college=v.category==='college', cash=v.category==='cash';
@@ -33,5 +34,5 @@ function calculate(v){
  const fits=cash?target<=v.saved:allIn<=totalCap+0.005&&(!college||loan<=v.futureIncome+0.005);
  return {gross,net,free,postFree,savings,price,down,fees,target,loan,monthly,allIn,totalCap,loanCap,maxLoan,maxPrice,neededDown,neededTarget,months,affordableMonths,fits,interest:Math.max(0,monthly*n-loan),remaining:Math.max(0,target-v.saved),progress:target===0?100:Math.min(100,100*v.saved/target),ongoingTooHigh:!cash&&v.ongoing>totalCap};
 }
-const api={presets,payment,principal,calculate};if(typeof module!=='undefined')module.exports=api;else root.Afford=api;
+const api={presets,payment,principal,calculate,estimateNet};if(typeof module!=='undefined')module.exports=api;else root.Afford=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
